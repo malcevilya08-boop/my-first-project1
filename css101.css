@@ -1,0 +1,24 @@
+.expert__icon{
+    display: flex;
+    justify-content: center;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+.expert__title{
+    display: flex;
+    justify-content: center;
+    font-weight: 200;
+}
+.expert__form__container {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+}
+
+.expert__form-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
